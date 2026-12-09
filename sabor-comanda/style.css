@@ -1,0 +1,221 @@
+
+/* A página: cor de fundo, letra e tudo centralizado.
+   Veio do: Crachá (o body). */
+body {
+  background-color: #FFF4E6;
+  color: #1E1E2A;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+/* Títulos na cor do restaurante.
+   Veio do: Crachá (o h1 laranja). */
+h1 {
+  color: #C2410C;
+}
+
+h2 {
+  color: #C2410C;
+  margin-top: 0;
+}
+
+#nome {
+  font-size: 24px;
+  color: #1E1E2A;
+  margin-top: 0;
+}
+
+.subtitulo {
+  color: #6B6B7B;
+}
+
+
+/* O cartão branco com sombra (cardápio, pedido e formulário).
+   Veio do: Crachá (.cartao). */
+.cartao {
+  background-color: white;
+  max-width: 360px;
+  margin: 24px auto;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  text-align: left;
+}
+
+/* Os textos em cima dos campos.
+   Veio do: Crachá (label). */
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+/* Os campos de digitar e de escolher.
+   Veio do: Crachá (input e select). */
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #D6D6E2;
+  border-radius: 8px;
+}
+
+/* A paleta de cor fica mais alta para dar para clicar.
+   Veio do: Crachá. */
+input[type="color"] {
+  height: 48px;
+  padding: 4px;
+}
+
+/* Os botões redondos.
+   Veio do: Crachá (button). */
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 18px;
+  color: white;
+  background-color: #1E1E2A;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* O botão do modo escuro, pequeno, no canto.
+   Veio do: Crachá (.botao-tema). */
+.botao-tema {
+  width: auto;
+  margin: 0;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+/* O botão Limpar pedido, pequeno e claro.
+   É o mesmo botão, só com outras cores. */
+.botao-claro {
+  background-color: white;
+  color: #6B6B7B;
+  border: 2px solid #D6D6E2;
+  padding: 8px;
+  font-size: 15px;
+}
+
+
+/* Textos com várias linhas: o "\n" do JavaScript vira linha nova.
+   Usado no cardápio e no pedido. */
+.texto {
+  white-space: pre-line;
+  line-height: 1.5;
+}
+
+/* O total, em destaque. */
+.total {
+  font-size: 24px;
+  font-weight: bold;
+  color: #C2410C;
+  text-align: right;
+}
+
+/* O recado do site.
+   Veio do: Jogo (.mensagem). */
+.mensagem {
+  font-size: 18px;
+  font-weight: bold;
+  min-height: 28px;
+}
+
+
+/* A comanda. O JavaScript troca a cor de fundo dela.
+   Veio do: Crachá (.cracha e as classes cracha-topo, cracha-nome...). */
+.comanda {
+  background-color: #C2410C;
+  color: white;
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.comanda p {
+  margin: 6px 0;
+}
+
+.comanda-topo {
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.comanda-nome {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.comanda-itens {
+  white-space: pre-line;
+}
+
+.comanda-total {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+/* O rodapé. */
+footer {
+  margin-top: 40px;
+  color: #6B6B7B;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 4px 0;
+}
+
+
+/* Modo escuro. O JavaScript liga e desliga a classe "escuro" no body,
+   e estas regras trocam as cores de cada parte.
+   Veio do: Crachá (body.escuro). */
+body.escuro {
+  background-color: #1E1E2A;
+  color: #F4F4F8;
+}
+
+body.escuro h2,
+body.escuro .total {
+  color: #FF8A4C;
+}
+
+body.escuro #nome {
+  color: #F4F4F8;
+}
+
+body.escuro .cartao {
+  background-color: #2C2C40;
+}
+
+body.escuro .subtitulo,
+body.escuro footer {
+  color: #C9C9D6;
+}
+
+body.escuro button {
+  background-color: #C2410C;
+}
+
+body.escuro .botao-claro {
+  background-color: #2C2C40;
+  color: #C9C9D6;
+  border-color: #4A4A60;
+}
+
+body.escuro input,
+body.escuro select {
+  background-color: #1E1E2A;
+  color: #F4F4F8;
+  border-color: #4A4A60;
+}
