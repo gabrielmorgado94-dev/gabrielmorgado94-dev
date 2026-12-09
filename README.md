@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no CEUNSP, de Cabreúva – SP, em transição para a área de **TI**, com foco em **Suporte Técnico / Help Desk** e desenvolvimento web.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no CEUNSP, de Cabreúva – SP
 
 ## Sobre mim
 
