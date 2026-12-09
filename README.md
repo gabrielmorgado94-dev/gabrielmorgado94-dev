@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no CEUNSP, de Cabreúva – SP
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na CEUNSP, de Cabreúva – SP
 
 ## Sobre mim
 
